@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Backend Developer (Python/Django) · DevOps Engineer </b><br/>
+  <b>Python Backend Engineer | DevOps & DevSecOps | Cloud-Native Applications </b><br/>
   <i>Designing REST APIs and the infrastructure that ships them reliably </i>
 </p>
 
